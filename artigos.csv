@@ -1,0 +1,193 @@
+openalex_id,ano,pesquisa,papel_da_visualizacao,fala_de_emergencia
+W4214917071,2005,emergencia,so mencao ou fora do tema,sim
+W621412787,2005,mesh,so mencao ou fora do tema,nao
+W2106482091,2006,mesh,estado da rede,nao
+W3146960060,2007,mesh,so mencao ou fora do tema,nao
+W2138033751,2007,mesh,so mencao ou fora do tema,nao
+W2033906428,2008,emergencia,coordenacao do socorro,sim
+W2098004403,2008,mesh,estado da rede,nao
+W2110073540,2008,mesh,estado da rede,nao
+W1963528278,2008,mesh,estado da rede,nao
+W2053385440,2008,mesh,estado da rede,nao
+W1490044447,2008,mesh,so mencao ou fora do tema,sim
+W2104151023,2008,mesh,so mencao ou fora do tema,nao
+W2148339288,2009,mesh,dados de sensores e pessoas,nao
+W1542728689,2009,mesh,dados de sensores e pessoas,nao
+W2141014483,2009,mesh,estado da rede,nao
+W2089972064,2009,mesh,simulacao e planeamento,nao
+W2024411413,2009,mesh,simulacao e planeamento,nao
+W2350972543,2009,mesh,so mencao ou fora do tema,nao
+W2100633639,2010,mesh,dados de sensores e pessoas,nao
+W1993878221,2010,mesh,estado da rede,nao
+W2404259880,2010,mesh,so mencao ou fora do tema,nao
+W2107716605,2011,mesh,dados de sensores e pessoas,nao
+W2183472582,2011,mesh,dados de sensores e pessoas,nao
+W2368153880,2011,emergencia,estado da rede,sim
+W2129488645,2011,mesh,so mencao ou fora do tema,nao
+W1889204552,2012,emergencia,dados de sensores e pessoas,sim
+W2072031906,2012,mesh,dados de sensores e pessoas,nao
+W2000687010,2012,mesh,estado da rede,nao
+W2022790739,2012,mesh,simulacao e planeamento,nao
+W272927208,2012,mesh,simulacao e planeamento,nao
+W2031568170,2012,mesh,so mencao ou fora do tema,nao
+W2088640676,2013,mesh,dados de sensores e pessoas,nao
+W2561753116,2013,mesh,dados de sensores e pessoas,nao
+W2025804930,2013,mesh,dados de sensores e pessoas,nao
+W2556555291,2013,mesh,dados de sensores e pessoas,nao
+W1598548216,2013,emergencia,risco e avisos a populacao,sim
+W2083609462,2013,mesh,estado da rede,nao
+W2026662997,2013,mesh,estado da rede,nao
+W1975227398,2013,mesh,simulacao e planeamento,nao
+W2413018078,2013,mesh,so mencao ou fora do tema,nao
+W2008766936,2014,mesh,coordenacao do socorro,sim
+W2046633678,2014,mesh,dados de sensores e pessoas,sim
+W2534323893,2014,mesh,dados de sensores e pessoas,nao
+W829164654,2014,mesh,estado da rede,nao
+W2003481083,2014,mesh,estado da rede,nao
+W2376966272,2014,emergencia,so mencao ou fora do tema,sim
+W132671732,2014,emergencia,so mencao ou fora do tema,sim
+W2338856263,2015,emergencia,dados de sensores e pessoas,sim
+W377789809,2015,mesh,estado da rede,nao
+W327312029,2015,mesh,simulacao e planeamento,nao
+W2169905140,2015,mesh,simulacao e planeamento,nao
+W2046447960,2015,mesh,simulacao e planeamento,nao
+W2089514866,2015,mesh,so mencao ou fora do tema,nao
+W2313348908,2016,mesh,coordenacao do socorro,sim
+W2562337283,2016,mesh,coordenacao do socorro,sim
+W2317713092,2016,mesh,coordenacao do socorro,sim
+W2803391808,2016,mesh,coordenacao do socorro,sim
+W2587597987,2016,mesh,dados de sensores e pessoas,nao
+W2489972020,2016,mesh,risco e avisos a populacao,sim
+W2346709782,2016,mesh,estado da rede,nao
+W2516591096,2016,mesh,estado da rede,nao
+W2513084793,2016,mesh,simulacao e planeamento,nao
+W2693557445,2016,mesh,simulacao e planeamento,nao
+W2340848853,2016,emergencia,so mencao ou fora do tema,sim
+W2808606972,2017,mesh,dados de sensores e pessoas,nao
+W2765427057,2017,mesh,dados de sensores e pessoas,nao
+W2606429754,2017,mesh,estado da rede,nao
+W2782916466,2017,mesh,estado da rede,nao
+W2794412076,2017,mesh,so mencao ou fora do tema,nao
+W7216900660,2017,mesh,so mencao ou fora do tema,nao
+W2745902129,2017,mesh,so mencao ou fora do tema,nao
+W7233653987,2018,emergencia,dados de sensores e pessoas,sim
+W2954530114,2018,mesh,dados de sensores e pessoas,nao
+W2783544451,2018,mesh,dados de sensores e pessoas,nao
+W2913717616,2018,mesh,dados de sensores e pessoas,nao
+W2786805578,2018,mesh,dados de sensores e pessoas,nao
+W3015419096,2018,mesh,dados de sensores e pessoas,nao
+W2883355348,2018,emergencia,risco e avisos a populacao,sim
+W2789017238,2018,mesh,estado da rede,nao
+W2897533514,2018,mesh,estado da rede,nao
+W2889289240,2018,mesh,estado da rede,nao
+W2972120497,2018,mesh,so mencao ou fora do tema,nao
+W2805947038,2018,mesh,so mencao ou fora do tema,nao
+W2897644212,2018,mesh,so mencao ou fora do tema,nao
+W2795088614,2018,mesh,so mencao ou fora do tema,nao
+W2946380943,2019,mesh,coordenacao do socorro,sim
+W2969026509,2019,mesh,dados de sensores e pessoas,sim
+W2976303102,2019,mesh,dados de sensores e pessoas,nao
+W2953713952,2019,mesh,dados de sensores e pessoas,nao
+W2999188977,2019,mesh,dados de sensores e pessoas,nao
+W2949141477,2019,mesh,dados de sensores e pessoas,nao
+W2979215619,2019,mesh,dados de sensores e pessoas,nao
+W2961021072,2019,mesh,dados de sensores e pessoas,nao
+W2966899620,2019,mesh,dados de sensores e pessoas,nao
+W565818782,2019,emergencia,so mencao ou fora do tema,nao
+W3014759100,2020,emergencia,coordenacao do socorro,sim
+W3109694770,2020,emergencia,dados de sensores e pessoas,sim
+W7233665596,2020,emergencia,dados de sensores e pessoas,sim
+W4233462721,2020,mesh,dados de sensores e pessoas,sim
+W3137565839,2020,mesh,dados de sensores e pessoas,nao
+W3030423580,2020,mesh,simulacao e planeamento,nao
+W3039821418,2020,emergencia,so mencao ou fora do tema,sim
+W3047809988,2020,mesh,so mencao ou fora do tema,nao
+W3171622931,2021,mesh,coordenacao do socorro,sim
+W7223616115,2021,emergencia,dados de sensores e pessoas,sim
+W4200114754,2021,mesh,dados de sensores e pessoas,nao
+W3160058203,2021,mesh,dados de sensores e pessoas,nao
+W3046273841,2021,mesh,dados de sensores e pessoas,nao
+W3137479365,2021,mesh,so mencao ou fora do tema,nao
+W4312395519,2022,mesh,estado da rede,nao
+W4224278429,2022,mesh,simulacao e planeamento,nao
+W4281985098,2022,emergencia,so mencao ou fora do tema,sim
+W4211039449,2022,emergencia,so mencao ou fora do tema,nao
+W4304975334,2022,emergencia,so mencao ou fora do tema,nao
+W4298110149,2022,mesh,so mencao ou fora do tema,nao
+W4239275159,2022,mesh,so mencao ou fora do tema,nao
+W4383755762,2023,emergencia,dados de sensores e pessoas,sim
+W4367059361,2023,emergencia,dados de sensores e pessoas,sim
+W7233672691,2023,emergencia,dados de sensores e pessoas,sim
+W4386280470,2023,emergencia,dados de sensores e pessoas,sim
+W7223620674,2023,emergencia,dados de sensores e pessoas,sim
+W7172129318,2023,mesh,dados de sensores e pessoas,sim
+W4387329091,2023,mesh,dados de sensores e pessoas,nao
+W4386616516,2023,mesh,dados de sensores e pessoas,nao
+W4313909296,2023,emergencia,risco e avisos a populacao,sim
+W4385312666,2023,ambos,so mencao ou fora do tema,sim
+W4322708203,2023,mesh,so mencao ou fora do tema,nao
+W4387703667,2023,mesh,so mencao ou fora do tema,nao
+W4413180541,2024,emergencia,dados de sensores e pessoas,sim
+W4394934300,2024,mesh,dados de sensores e pessoas,nao
+W4398174363,2024,mesh,dados de sensores e pessoas,nao
+W4403638341,2024,mesh,dados de sensores e pessoas,nao
+W4393405605,2024,mesh,dados de sensores e pessoas,nao
+W4400114098,2024,mesh,dados de sensores e pessoas,nao
+W4406894374,2024,mesh,dados de sensores e pessoas,nao
+W4402353136,2024,mesh,estado da rede,nao
+W7244023948,2024,emergencia,simulacao e planeamento,sim
+W4403473560,2024,emergencia,so mencao ou fora do tema,sim
+W4403539566,2024,emergencia,so mencao ou fora do tema,sim
+W4393082443,2024,mesh,so mencao ou fora do tema,nao
+W4409313510,2025,emergencia,coordenacao do socorro,sim
+W4417522269,2025,mesh,coordenacao do socorro,sim
+W4417282982,2025,mesh,coordenacao do socorro,sim
+W4416454650,2025,mesh,coordenacao do socorro,sim
+W7170033958,2025,ambos,dados de sensores e pessoas,sim
+W4412445929,2025,emergencia,dados de sensores e pessoas,sim
+W7130325277,2025,emergencia,dados de sensores e pessoas,sim
+W4416183597,2025,emergencia,dados de sensores e pessoas,sim
+W4414736227,2025,emergencia,dados de sensores e pessoas,sim
+W4417262807,2025,mesh,dados de sensores e pessoas,sim
+W4416068799,2025,mesh,dados de sensores e pessoas,sim
+W4414605996,2025,mesh,dados de sensores e pessoas,nao
+W4416970024,2025,mesh,dados de sensores e pessoas,nao
+W7119114656,2025,mesh,dados de sensores e pessoas,nao
+W7120228932,2025,mesh,dados de sensores e pessoas,nao
+W4417132264,2025,mesh,dados de sensores e pessoas,nao
+W7131691375,2025,mesh,dados de sensores e pessoas,nao
+W7133330270,2025,mesh,dados de sensores e pessoas,nao
+W4407414702,2025,mesh,dados de sensores e pessoas,nao
+W7118005034,2025,mesh,dados de sensores e pessoas,nao
+W4414021358,2025,mesh,dados de sensores e pessoas,nao
+W4412129359,2025,mesh,dados de sensores e pessoas,nao
+W4417217950,2025,mesh,dados de sensores e pessoas,nao
+W4414630394,2025,emergencia,risco e avisos a populacao,sim
+W7114890467,2025,emergencia,risco e avisos a populacao,sim
+W4416336884,2025,emergencia,risco e avisos a populacao,sim
+W4415300280,2025,emergencia,risco e avisos a populacao,sim
+W7125978127,2025,emergencia,risco e avisos a populacao,sim
+W7127548620,2025,emergencia,risco e avisos a populacao,sim
+W7123405831,2025,mesh,estado da rede,nao
+W4414271575,2025,emergencia,simulacao e planeamento,sim
+W4410887540,2025,mesh,simulacao e planeamento,sim
+W7239695692,2025,mesh,simulacao e planeamento,nao
+W7213458809,2025,emergencia,so mencao ou fora do tema,sim
+W7110957249,2025,emergencia,so mencao ou fora do tema,sim
+W4416715064,2025,emergencia,so mencao ou fora do tema,sim
+W4415692450,2025,emergencia,so mencao ou fora do tema,sim
+W7117610907,2025,emergencia,so mencao ou fora do tema,sim
+W4417495393,2025,emergencia,so mencao ou fora do tema,sim
+W4414432102,2025,emergencia,so mencao ou fora do tema,sim
+W4414033242,2025,emergencia,so mencao ou fora do tema,sim
+W4408207097,2025,emergencia,so mencao ou fora do tema,sim
+W4411692042,2025,mesh,so mencao ou fora do tema,sim
+W4414838161,2025,emergencia,so mencao ou fora do tema,nao
+W4411736381,2025,mesh,so mencao ou fora do tema,nao
+W4414221238,2025,mesh,so mencao ou fora do tema,nao
+W4414605987,2025,mesh,so mencao ou fora do tema,nao
+W4412166967,2025,mesh,so mencao ou fora do tema,nao
+W4407665241,2025,mesh,so mencao ou fora do tema,nao
+W4409142199,2025,mesh,so mencao ou fora do tema,nao
+W4416878149,2025,mesh,so mencao ou fora do tema,nao
+W7106194807,2025,mesh,so mencao ou fora do tema,nao

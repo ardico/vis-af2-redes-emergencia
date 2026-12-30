@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A visualização na literatura de comunicações de emergência e redes mesh (OpenAlex, 2005–2025)</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<style>
+  :root { --tinta: #1d2330; --suave: #5b6475; --fundo: #f4f5f8; --cartao: #fff; --borda: #e3e6ec; --vermelho: #b03a2e; --azul: #2f6690; --neutro: #9fb4ca; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif; color: var(--tinta); margin: 0; background: var(--fundo); -webkit-font-smoothing: antialiased; }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 20px 48px; }
+  .eyebrow { display: inline-block; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); background: #e4eef6; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+  h1 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); margin: 0 0 10px; line-height: 1.15; letter-spacing: -.01em; text-wrap: balance; }
+  h1 em { font-style: normal; color: var(--vermelho); }
+  .sub { color: var(--suave); margin: 0 0 24px; font-size: 1.05rem; line-height: 1.5; max-width: 780px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 18px; }
+  .stat { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 1.9rem; line-height: 1; margin-bottom: 6px; }
+  .stat span { font-size: .85rem; color: var(--suave); }
+  .stat.dest b { color: var(--vermelho); }
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; padding: 18px 18px 12px; box-shadow: 0 8px 24px rgba(20,30,50,.06); }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin-bottom: 8px; }
+  .leg { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .88rem; }
+  .leg i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 7px; vertical-align: -1px; }
+  button { font: inherit; font-size: .9rem; font-weight: 600; padding: 9px 16px; border: none; background: var(--vermelho); color: #fff; border-radius: 999px; cursor: pointer; box-shadow: 0 4px 12px rgba(176,58,46,.35); transition: transform .15s, background .15s; }
+  button:hover { background: #8e2c22; transform: translateY(-1px); }
+  button:focus-visible { outline: 3px solid #f0b400; outline-offset: 2px; }
+  button[aria-pressed="true"] { background: #fff; color: var(--vermelho); box-shadow: inset 0 0 0 2px var(--vermelho); }
+  #nota { min-height: 1.4em; margin: 0 0 4px; font-size: .88rem; color: #444; text-align: right; }
+  .rolar { overflow-x: auto; }
+  svg { width: 100%; min-width: 760px; height: auto; display: block; font-family: inherit; }
+  .pt { cursor: pointer; transition: opacity .25s; outline: none; }
+  .pt:hover, .pt:focus { stroke: var(--tinta); stroke-width: 2; }
+  .rot { cursor: pointer; outline: none; }
+  .rot .pilula { fill: transparent; transition: fill .15s; }
+  .rot:hover .pilula, .rot:focus .pilula { fill: #e8edf5; }
+  .tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--borda); border-radius: 10px; padding: 10px 12px; font-size: .86rem; max-width: 300px; box-shadow: 0 10px 28px rgba(20,30,50,.18); opacity: 0; transition: opacity .15s; line-height: 1.4; top: 0; left: 0; }
+  .tip b { display: block; margin-bottom: 4px; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--suave); }
+  .tip small { display: block; margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--borda); font-size: .76rem; color: var(--azul); }
+  footer { margin-top: 28px; font-size: .8rem; color: var(--suave); line-height: 1.6; }
+  footer a { color: var(--azul); }
+  footer p { margin: 0 0 8px; }
+  @media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } #nota { text-align: left; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  body.forum .sub, body.forum footer, body.forum button, body.forum #nota { display: none; }
+  body.forum .stats { margin-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="eyebrow">VIS · AF2 · Comunicações de emergência e redes mesh</span>
+  <h1>Dos 24 artigos que visualizam o estado da rede, <em>só 1 fala de emergência</em></h1>
+  <p class="sub">Entre 2005 e 2025, só 1,2% dos artigos sobre comunicações de emergência e 0,7% dos artigos sobre redes mesh mencionam visualização no título ou no resumo. Cada ponto é um artigo em que se percebe para que serve a visualização, colocado no ano de publicação. Passe o rato (ou use o teclado) por um ponto para ler o título e pelos nomes das linhas para ver o que significam.</p>
+  <div class="stats">
+    <div class="stat"><b>192</b><span>artigos mencionam visualização</span></div>
+    <div class="stat"><b>136</b><span>com uma função identificada</span></div>
+    <div class="stat"><b>24</b><span>mostram o estado da rede</span></div>
+    <div class="stat dest"><b>1</b><span>desses 24 fala de emergência</span></div>
+  </div>
+  <div class="cartao">
+    <div class="topo">
+      <div class="leg"><span><i style="background:var(--vermelho)"></i>fala de emergência, catástrofe ou socorro</span><span><i style="background:var(--neutro)"></i>não fala</span></div>
+      <button id="btn" aria-pressed="false">▶ Destacar os que falam de emergência</button>
+    </div>
+    <p id="nota" aria-live="polite"></p>
+    <div class="rolar"><div id="fig"></div></div>
+  </div>
+  <footer>
+    <p>Dados: <a href="https://openalex.org">OpenAlex</a> (licença CC0), pedidos feitos a 28 e 30 de dezembro de 2026. «Fala de emergência» quer dizer que o título ou o resumo o refere. O papel da visualização foi atribuído a partir do título e do resumo, com apoio de inteligência artificial generativa. Os outros 56 artigos só mencionam a palavra, são de outros temas ou não têm resumo que permita classificar.</p>
+    <p>Figura feita em D3. Código, pedidos e lista dos artigos: <a href="https://github.com/ardico/vis-af2-redes-emergencia">github.com/ardico/vis-af2-redes-emergencia</a>. Armando Correia, AF2 de VIS, Doutoramento em Ciência e Tecnologia Web, 2026.</p>
+  </footer>
+</main>
+<div class="tip" id="tip" role="status"></div>
+<script>
+// [identificador no OpenAlex, ano, papel, fala de emergência, título]
+const dados = [
+  ["W2106482091", 2006, "R", 0, "Experiences from the design, deployment, and usage of the UCSB meshnet testbed"],
+  ["W2033906428", 2008, "C", 1, "DUMBO II: a V-2-I emergency network"],
+  ["W2098004403", 2008, "R", 0, "Mesh Topology Viewer (MTV): an SVG-based interactive mesh network topology visualization tool"],
+  ["W2110073540", 2008, "R", 0, "SCUBA: Focus and Context for Real-Time Mesh Network Health Diagnosis"],
+  ["W1963528278", 2008, "R", 0, "Continuous monitoring of wide-area wireless networks: data collection and visualization"],
+  ["W2053385440", 2008, "R", 0, "Quality of experience: the route to scalable performance evaluation of networked systems?"],
+  ["W2148339288", 2009, "D", 0, "Visualisation of Spectator Activity at Stadium Events"],
+  ["W1542728689", 2009, "D", 0, "Wireless Sensor Network for Electric Transmission Line Monitoring"],
+  ["W2141014483", 2009, "R", 0, "Demonstration of automatic address and radio parameters assignment in MANET using DHCP protocol extensions"],
+  ["W2089972064", 2009, "S", 0, "A demonstration of the RapidMesh development toolkit"],
+  ["W2024411413", 2009, "S", 0, "Three dimensional Peer-2-Peer (3DP2P) networks"],
+  ["W2100633639", 2010, "D", 0, "Real-Time Environmental Monitoring and Notification for Public Safety"],
+  ["W1993878221", 2010, "R", 0, "Enhancing wi-fi coverage through ZigBee mesh network of energy scan devices"],
+  ["W2107716605", 2011, "D", 0, "SIRLAB-NETSIG integration for environmental surveillance monitoring in wireless mesh sensor networks"],
+  ["W2183472582", 2011, "D", 0, "Scalable ZigBee-Based Smart Authentication and Access Control System Design Using XMOS Programmable Chips"],
+  ["W2368153880", 2011, "R", 1, "Design and Implementation of the Satellite and 3G Network Convergence Communication System"],
+  ["W1889204552", 2012, "D", 1, "Android based Body Area Network for the evaluation of medical parameters"],
+  ["W2072031906", 2012, "D", 0, "Architecture of Meteorology Observing System Based on Wireless Sensor Networks"],
+  ["W2000687010", 2012, "R", 0, "OpenWSN: a standards-based low-power wireless development environment"],
+  ["W2022790739", 2012, "S", 0, "Node Placement in WMNs and Visualization of Evolutionary Computation Process Using WMN-GA System"],
+  ["W272927208", 2012, "S", 0, "Transparent metropolitan vehicular network - design and fast prototyping methodology"],
+  ["W2088640676", 2013, "D", 0, "Practical Implementation of WSN Based Data Acquisition System with External Connectivity"],
+  ["W2561753116", 2013, "D", 0, "Integrating open hardware and software: An ocean drifter prototype"],
+  ["W2025804930", 2013, "D", 0, "Distributed Sensor Logging: As Easy as a Mesh of Yoyos"],
+  ["W2556555291", 2013, "D", 0, "Cross-Domain Integration of home automation, entertainment, and e-Health using Wireless Sensor Network"],
+  ["W1598548216", 2013, "P", 1, "Visualization for Hurricane Storm Surge Risk Awareness and Emergency Communication"],
+  ["W2083609462", 2013, "R", 0, "Mesh Net Viewer: A Visualization System for Wireless Mesh Networks"],
+  ["W2026662997", 2013, "R", 0, "Supporting the Visual Analysis of Dynamic Networks by Clustering associated Temporal Attributes"],
+  ["W1975227398", 2013, "S", 0, "CoAP-mediated hybrid simulation and visualisation environment for specknets"],
+  ["W2008766936", 2014, "C", 1, "Demo: wireless IP mesh on android for fire-fighters monitoring"],
+  ["W2046633678", 2014, "D", 1, "Live Demo: Sensor network system for rainwater grid: APCCAS track selection: System and networks for safe and secure life"],
+  ["W2534323893", 2014, "D", 0, "Manufacturing low-cost wifi-based electric energy meter"],
+  ["W829164654", 2014, "R", 0, "802.11s Wireless Mesh Network Visualization Application"],
+  ["W2003481083", 2014, "R", 0, "Mesh Net Viewer II: An Extended Visualization System for Wireless Mesh Networks"],
+  ["W2338856263", 2015, "D", 1, "Development of underground mine monitoring and communication system integrated ZigBee and GIS"],
+  ["W377789809", 2015, "R", 0, "Design and Implementation of a Visualization System for Wireless Mesh Networks"],
+  ["W327312029", 2015, "S", 0, "Interface and results visualization of WMN-GA simulation system: Evaluation for Exponential and Weibull distributions considering different transmission rates"],
+  ["W2169905140", 2015, "S", 0, "Wireless Mesh Router Placement with Constraints of Gateway Positions and QoS"],
+  ["W2046447960", 2015, "S", 0, "Simulating large-scale airborne networks with ns-3"],
+  ["W2313348908", 2016, "C", 1, "Intelligent Dashboard for augmented reality based incident command response co-ordination"],
+  ["W2562337283", 2016, "C", 1, "Contextual geotracking service of incident markers in disaster search-and-rescue operations"],
+  ["W2317713092", 2016, "C", 1, "Panacea's Cloud: Augmented reality for mass casualty disaster incident triage and co-ordination"],
+  ["W2803391808", 2016, "C", 1, "Intelligent user interfaces for internet-of-things based web applications"],
+  ["W2587597987", 2016, "D", 0, "Harnessing the flow of ecological data across networks, middleware, and applications"],
+  ["W2489972020", 2016, "P", 1, "3D GUI for flash floods modeling: Applications in river catchments"],
+  ["W2346709782", 2016, "R", 0, "A Study on a Visualization Method Using Self-Organizing Map for Link Status in MIMO Mesh Networks"],
+  ["W2516591096", 2016, "R", 0, "Constructing Infrastructure wireless network using open source"],
+  ["W2513084793", 2016, "S", 0, "Gateway placement for wirless mesh networks in smart grid network planning"],
+  ["W2693557445", 2016, "S", 0, "Simulation Framework for Realization of Priority-based ZigBee Network"],
+  ["W2808606972", 2017, "D", 0, "Wireless RFID Sensors in a Mesh Network for Discrete Manufacturing: An Industry 4.0 Application"],
+  ["W2765427057", 2017, "D", 0, "Development of a Continuous Leaf Monitoring System to Predict Plant Water Status"],
+  ["W2606429754", 2017, "R", 0, "G.O.T.H.A.M. - mesh network management and visualization for batman-adv"],
+  ["W2782916466", 2017, "R", 0, "Performance tracking and risk assessment of wireless mesh networks: A WiP framework"],
+  ["W7233653987", 2018, "D", 1, "Real-Time Emergency Communication System for HAZMAT Incidents (REaCH) - Phase I"],
+  ["W2954530114", 2018, "D", 0, "Implementation of IOT in development of intelligent campus lighting system using mesh network"],
+  ["W2783544451", 2018, "D", 0, "Sensei: Sensing Educational Interaction"],
+  ["W2913717616", 2018, "D", 0, "Distributed Electromagnetic Spectrum Detection System Based on Self-organizing Network"],
+  ["W2786805578", 2018, "D", 0, "Spot-r by Triax"],
+  ["W3015419096", 2018, "D", 0, "Considerations for identification of moisture in building materials using Bluetooth®"],
+  ["W2883355348", 2018, "P", 1, "Visualizing Disaster Communication on Twitter During Hurricane Irma"],
+  ["W2789017238", 2018, "R", 0, "Local Visualization for Troubleshooting the RF Mesh Network in a Wireless Metering System"],
+  ["W2897533514", 2018, "R", 0, "Mesh Network Convergence Management System Using Software-Defined Network"],
+  ["W2889289240", 2018, "R", 0, "A Management Model for Low Powered Wireless Personal Area Networks"],
+  ["W2946380943", 2019, "C", 1, "Hierarchical Cloud-Fog Platform for Communication in Disaster Incident Coordination"],
+  ["W2969026509", 2019, "D", 1, "Wildfire Detection using Wireless Mesh Network"],
+  ["W2976303102", 2019, "D", 0, "Bluetooth Mesh Networking: An Enabler of Smart Factory Connectivity and Management"],
+  ["W2953713952", 2019, "D", 0, "Disruptive Technologies supporting Agricultural Education"],
+  ["W2999188977", 2019, "D", 0, "Monitoring the condition of the protective fence above the railway track"],
+  ["W2949141477", 2019, "D", 0, "The Indoor Environment Monitoring System for Intelligent Buildings Using Wifi Mesh Based Internet of Things (demo)"],
+  ["W2979215619", 2019, "D", 0, "Design and realization of an open-source and modular smart meter"],
+  ["W2961021072", 2019, "D", 0, "Optimizing office space utilization using an Indoor Air Quality sensor network"],
+  ["W2966899620", 2019, "D", 0, "Intelligent Wireless Sensor Networks for Early Fire Warning System"],
+  ["W3014759100", 2020, "C", 1, "Responding to COVID-19: The UW Medicine Information Technology Services Experience"],
+  ["W3109694770", 2020, "D", 1, "Designing a Real-Time Integrated First Responder Health and Environmental Monitoring Dashboard"],
+  ["W7233665596", 2020, "D", 1, "Real-Time Emergency Communication System for HAZMAT Incidents (REaCH)"],
+  ["W4233462721", 2020, "D", 1, "Smart Safety Guard – Improving Safety Through Real-Time People Localization"],
+  ["W3137565839", 2020, "D", 0, "Developing and Using Disruptive Technologies in Agricultural Education"],
+  ["W3030423580", 2020, "S", 0, "Study on the Link Sensitivity of ZigBee"],
+  ["W3171622931", 2021, "C", 1, "Disaster Resilient Mesh Network With Data Synchronization Using Nervenet"],
+  ["W7223616115", 2021, "D", 1, "Wireless Sensor Integration into System’s Network for Real-time Data Streaming: Lessons Learned"],
+  ["W4200114754", 2021, "D", 0, "Network of Outdoor Air Purification Systems: Air Quality Measurement, Analysis and Display Systems using Mesh Network Topology"],
+  ["W3160058203", 2021, "D", 0, "Wireless Sensor Network with Mesh Topology for Carbon Dioxide Monitoring in a Winery"],
+  ["W3046273841", 2021, "D", 0, "Smart Safety Guard – Improving Safety Through Real-Time People Localization"],
+  ["W4312395519", 2022, "R", 0, "Towards a Monitoring System for a LoRa Mesh Network"],
+  ["W4224278429", 2022, "S", 0, "Research and Design of High-Fidelity Experimental Bed System for Wireless Sensor Network"],
+  ["W4383755762", 2023, "D", 1, "Applying the Trajectories Conceptual Framework: A Case Study of an IoT Health Data Monitoring Application"],
+  ["W4367059361", 2023, "D", 1, "An IoT Dashboard Monitoring First Responders’ Health and Environmental Data during HAZMAT Emergencies"],
+  ["W7233672691", 2023, "D", 1, "Real-Time Emergency Communication System for HAZMAT Incidents (REaCH) - Phase III-VI"],
+  ["W4386280470", 2023, "D", 1, "Hybrid IoT System for Emergency Responders"],
+  ["W7223620674", 2023, "D", 1, "Applying the Trajectories Conceptual Framework: A case study of an IoT health data monitoring application"],
+  ["W7172129318", 2023, "D", 1, "Engineering Approach to Continuous Methane Monitoring Using Sensor Networks and EPA-Compliant Data Acquisition Techniques"],
+  ["W4387329091", 2023, "D", 0, "Establishing Mesh Network to Transfer and Visualize Data for Safety of Underground Miners"],
+  ["W4386616516", 2023, "D", 0, "An AI-based Wild Animal Detection System and Its Application"],
+  ["W4313909296", 2023, "P", 1, "Landslide Early Warning Systems: Requirements and Solutions for Disaster Risk Reduction—India"],
+  ["W4413180541", 2024, "D", 1, "Sniffing out the Path: Olfactory Localization based Low-Cost SLAM for Disaster Scenarios"],
+  ["W4394934300", 2024, "D", 0, "LoRa Wireless Mesh Network for Lake Biology Study"],
+  ["W4398174363", 2024, "D", 0, "LoRa Wireless Mesh Network for Lake Biology Study"],
+  ["W4403638341", 2024, "D", 0, "Pengembangan Mesh Network Sebagai Ekspansi Protokol LoRaWAN di Politeknik Negeri Malang"],
+  ["W4393405605", 2024, "D", 0, "Optimizing Power Grid Operations with IoT-Based Distribution Transformer Monitoring System"],
+  ["W4400114098", 2024, "D", 0, "The Influence of Choosing Sensor Locations Inside Closed Facilities on the Reliability, Adaptability, and Energy Efficiency of IoT Systems"],
+  ["W4406894374", 2024, "D", 0, "A Real-Time Indoor Air Quality Monitoring System for Hospitals"],
+  ["W4402353136", 2024, "R", 0, "Demo: Framework for Rapidly Reproducible Wireless Mesh Network Testbeds"],
+  ["W7244023948", 2024, "S", 1, "Energy-Aware Emergency Routing Optimization in Wireless Sensor Networks Using Threshold-Based Communication and Weighted Path Selection"],
+  ["W4409313510", 2025, "C", 1, "Enhancing Emergency Communication in Radiology: The Role of Real-Time Dashboards"],
+  ["W4417522269", 2025, "C", 1, "Disaster-Resilient Mesh Network with AI Load Balancing"],
+  ["W4417282982", 2025, "C", 1, "A Wearable IoT-Based Rescue System Using LoRa Mesh Network and Physiological Monitoring for Mountain Emergency Response"],
+  ["W4416454650", 2025, "C", 1, "Real-Time Flood Resource Allocation & Rescue Coordination System"],
+  ["W7170033958", 2025, "D", 1, "LoRa-Based Emergency Communication System for Integrated Health and Environmental Monitoring"],
+  ["W4412445929", 2025, "D", 1, "Real-Time Wireless Emergency Communication for Hazardous Environments"],
+  ["W7130325277", 2025, "D", 1, "Integrated Driver safety and Accident Prevention Technology"],
+  ["W4416183597", 2025, "D", 1, "Design and Development of Fisherlink: A Solar-Powered VHF Radio with APRS and Integrated Database for Real-Time Location Tracking and SOS Messaging"],
+  ["W4414736227", 2025, "D", 1, "Development of a Smart Women Safety ID with Real-Time Gas Detection and Crime-Aware Emergency Alerts System"],
+  ["W4417262807", 2025, "D", 1, "Adaptive Environmental Monitoring and Alert Network (AEMAN)"],
+  ["W4416068799", 2025, "D", 1, "FALCON DROP - A CanSat System with Integrated Sensing for Real-Time Environmental Diagnostics in Disaster Zones"],
+  ["W4414605996", 2025, "D", 0, "A Digital Twin Framework for Indoor Environmental Quality using IoT and Wireless Mesh Networks"],
+  ["W4416970024", 2025, "D", 0, "SIMOC Live: A Scalable, Open-source, Mesh Network Based Platform for ECLSS Monitoring"],
+  ["W7119114656", 2025, "D", 0, "Water Meter Monitoring System for Residential Using Mesh Network with Message Queuing Telemetry Transport (MQTT) Protocol"],
+  ["W7120228932", 2025, "D", 0, "Monitoring the Effectiveness of Energy Consumption for Old Buildings Using Data Gathered Through Temperature, Humidity, and Light Intensity"],
+  ["W4417132264", 2025, "D", 0, "Development of a Real-Time, Indoor Air Quality Monitoring System for Public Utility Buses"],
+  ["W7131691375", 2025, "D", 0, "Low-Cost IoT Sensor Networks for Real-Time Water Quality Monitoring in Refugee Camps"],
+  ["W7133330270", 2025, "D", 0, "Mesh-Based Environmental Monitoring System for Residential Spaces"],
+  ["W4407414702", 2025, "D", 0, "Development of a Wireless Sensing Module for Propulsion Testing"],
+  ["W7118005034", 2025, "D", 0, "Development of a Digital Twin Platform for Green Infrastructure Evaluation"],
+  ["W4414021358", 2025, "D", 0, "Research on the construction of LED intelligent lighting system for buildings based on ZigBee"],
+  ["W4412129359", 2025, "D", 0, "Design and Algorithm Optimization of Nuclear Radiation Monitoring System Based on Wireless Sensor Network"],
+  ["W4417217950", 2025, "D", 0, "Lunar Sensor Network and Community Science with the Great Lunar Expedition For Everyone"],
+  ["W4414630394", 2025, "P", 1, "Visualizing Wildfire Response: A Spatiotemporal Analysis of Social Media Photos Uploads in Los Angeles"],
+  ["W7114890467", 2025, "P", 1, "Mobile Network-Enabled Visualisation Framework for Real-Time Disaster Science Communication and Response Coordination"],
+  ["W4416336884", 2025, "P", 1, "Road Accident Safety Using Mobile Application"],
+  ["W4415300280", 2025, "P", 1, "Mapping the Past and Informing the Future: A Framework for Accessing and Communicating Historic Canadian Flood Impact Data"],
+  ["W7125978127", 2025, "P", 1, "Research on Spatial Information Transmission and Decision Support for Emergency Broadcast Hosting Empowered by GIS Technology"],
+  ["W7127548620", 2025, "P", 1, "Investigating Flood-Driven Nexus Interlinkages: Insights into Strengthening Urban Resilience in Changing Climate Conditions"],
+  ["W7123405831", 2025, "R", 0, "A system for monitoring and querying LoRa mesh network nodes"],
+  ["W4414271575", 2025, "S", 1, "Digital Twin-Empowered Post-Disaster Movable Base Station Deployment Optimization"],
+  ["W4410887540", 2025, "S", 1, "Digital Twin System for Wireless Mesh Camera Node Placement Optimization of Japanese Small and Medium Sized Rivers Monitoring"],
+  ["W7239695692", 2025, "S", 0, "Simulation of the availability and initialization speed of a layer 2 mesh network"]
+].map(([id, ano, papel, em, titulo]) => ({ id, ano, papel, em, titulo }));
+
+const papeis = [
+  { id: "R", nome: "O estado da rede", nota: "nós, ligações, tráfego", h: 92, def: "A visualização mostra a própria rede: que nós estão ativos, como se ligam e que tráfego passa." },
+  { id: "S", nome: "Simulação e planeamento", nota: "onde posicionar os nós, ensaios", h: 60, def: "A visualização ajuda a escolher onde posicionar os nós ou a ensaiar a rede antes de a instalar." },
+  { id: "D", nome: "Dados de sensores e pessoas", nota: "a rede só os transporta", h: 98, def: "O que se vê são as medições que a rede transporta, como a qualidade do ar, a saúde ou a localização de pessoas." },
+  { id: "C", nome: "Coordenação do socorro", nota: "painéis de comando", h: 60, def: "Painéis e mapas para quem dirige as operações de socorro." },
+  { id: "P", nome: "Risco e avisos à população", nota: "mapas, redes sociais", h: 60, def: "Mapas e análises do risco ou dos avisos, incluindo mensagens em redes sociais." }
+];
+const porId = Object.fromEntries(papeis.map(p => [p.id, p]));
+
+const W = 960, esq = 208, dir = 104, R = 4.4, passo = 9.4, porLinha = 3, folga = 16;
+let y = 6;
+papeis.forEach(p => { p.topo = y; p.base = y + p.h; y = p.base + folga; });
+const H = y + 22;
+const x = d3.scaleBand().domain(d3.range(2005, 2026)).range([esq, W - dir]);
+const cx = ano => x(ano) + x.bandwidth() / 2;
+
+const tip = d3.select("#tip");
+const esconde = () => tip.style("opacity", 0);
+const mostraTip = (ev, titulo, texto, pe) => {
+  tip.html("");
+  tip.append("b").text(titulo); tip.append("span").text(texto);
+  if (pe) tip.append("small").text(pe);
+  const r = ev.currentTarget.getBoundingClientRect(), t = tip.node().getBoundingClientRect();
+  let l = r.right + 10;
+  if (l + t.width > window.innerWidth - 8) l = Math.max(8, r.left - t.width - 10);
+  const cima = Math.max(8, Math.min(r.top - 8, window.innerHeight - t.height - 8));
+  tip.style("left", window.scrollX + l + "px").style("top", window.scrollY + cima + "px").style("opacity", 1);
+};
+
+const svg = d3.select("#fig").append("svg").attr("viewBox", [0, 0, W, H]).attr("role", "group")
+  .attr("aria-label", "Gráfico de pontos por ano e por papel da visualização. Estado da rede: 24 artigos, 1 fala de emergência. Simulação e planeamento: 16, 3. Dados de sensores e pessoas: 73, 23. Coordenação do socorro: 13, 13. Risco e avisos à população: 10, 10.");
+
+// zona em destaque: o estado da rede
+const rede = porId.R;
+svg.append("rect").attr("x", 0).attr("y", rede.topo).attr("width", W).attr("height", rede.h + 8).attr("fill", "#f6f1e7").attr("rx", 8);
+
+// anos de referência
+const anos = [2005, 2010, 2015, 2020, 2025];
+svg.append("g").selectAll("line").data(anos).join("line").attr("x1", cx).attr("x2", cx).attr("y1", rede.topo + 6).attr("y2", H - 22)
+  .attr("stroke", "#dfe3ea").attr("stroke-dasharray", "2 4");
+svg.append("g").selectAll("text").data(anos).join("text").attr("x", cx).attr("y", H - 5).attr("text-anchor", "middle").attr("font-size", 12.5).attr("fill", "#5b6475").text(d => d);
+
+let filtro = null, soEmergencia = false;
+const visivel = d => (!filtro || d.papel === filtro) && (!soEmergencia || d.em);
+
+// linhas: nome, explicação e contagem
+papeis.forEach(p => {
+  const g = dados.filter(d => d.papel === p.id), e = d3.sum(g, d => d.em), m = p.base - 22;
+  svg.append("line").attr("x1", esq).attr("x2", W - dir).attr("y1", p.base).attr("y2", p.base).attr("stroke", "#cfd6e0");
+  const r = svg.append("g").attr("class", "rot").attr("tabindex", 0).attr("role", "img").attr("aria-label", `${p.nome}: ${p.def}`);
+  r.append("rect").attr("class", "pilula").attr("x", 6).attr("y", m - 17).attr("width", esq - 16).attr("height", 42).attr("rx", 8);
+  r.append("text").attr("x", 14).attr("y", m).attr("font-size", 13.5).attr("font-weight", 700).attr("fill", "#1d2330").text(p.nome);
+  r.append("text").attr("x", 14).attr("y", m + 17).attr("font-size", 12).attr("fill", "#5b6475").text(p.nota);
+  r.on("mouseenter focus", ev => { filtro = p.id; pinta(); mostraTip(ev, p.nome, p.def, `${e} em ${g.length} ${e === 1 ? "fala" : "falam"} de emergência`); })
+   .on("mouseleave blur", () => { filtro = null; pinta(); esconde(); });
+  const t = svg.append("text").attr("x", W - 12).attr("y", m + 9).attr("text-anchor", "end").attr("font-size", 13).attr("fill", "#5b6475");
+  t.append("tspan").attr("font-size", 22).attr("font-weight", 700).attr("fill", "#b03a2e").text(e);
+  t.append("tspan").text(` em ${g.length}`);
+});
+
+// posição de cada ponto: grupos de três por ano, os de emergência em baixo
+d3.groups(dados, d => d.papel, d => d.ano).forEach(([papel, porAno]) => porAno.forEach(([ano, g]) => {
+  g.sort((a, b) => b.em - a.em).forEach((d, i) => {
+    const linha = Math.floor(i / porLinha), n = Math.min(porLinha, g.length - linha * porLinha);
+    d.x = cx(ano) + ((i % porLinha) - (n - 1) / 2) * passo;
+    d.y = porId[papel].base - R - 2 - linha * passo;
+  });
+}));
+
+const abre = d => window.open("https://openalex.org/" + d.id, "_blank", "noopener");
+const pontos = svg.append("g").selectAll("circle").data(dados).join("circle")
+  .attr("class", "pt").attr("tabindex", 0).attr("role", "link").attr("r", R)
+  .attr("cx", d => d.x).attr("cy", d => d.y).attr("fill", d => d.em ? "#b03a2e" : "#9fb4ca")
+  .attr("aria-label", d => `${d.titulo}, ${d.ano}`)
+  .on("mouseenter focus", (ev, d) => mostraTip(ev, `${d.ano} · ${porId[d.papel].nome}`, d.titulo, "Clique para abrir o registo no OpenAlex"))
+  .on("mouseleave blur", esconde)
+  .on("click", (ev, d) => abre(d))
+  .on("keydown", (ev, d) => { if (ev.key === "Enter") abre(d); });
+const pinta = () => pontos.style("opacity", d => visivel(d) ? 1 : .13);
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  pontos.attr("cy", d => d.y - 30).attr("fill-opacity", 0)
+    .transition().delay(d => (d.ano - 2005) * 45).duration(450).ease(d3.easeCubicOut)
+    .attr("cy", d => d.y).attr("fill-opacity", 1);
+}
+
+// anotação do único artigo
+const unico = dados.find(d => d.papel === "R" && d.em);
+const nota = svg.append("g").attr("pointer-events", "none");
+nota.append("line").attr("x1", unico.x).attr("x2", unico.x).attr("y1", unico.y - R - 3).attr("y2", rede.topo + 36).attr("stroke", "#b03a2e");
+nota.append("text").attr("x", unico.x).attr("y", rede.topo + 30).attr("text-anchor", "middle").attr("font-size", 12.5).attr("fill", "#333")
+  .text("o único é de 2011: um sistema de satélite e 3G, não uma rede mesh");
+
+// botão
+const total = d3.sum(dados, d => d.em);
+const btn = d3.select("#btn").on("click", () => {
+  soEmergencia = !soEmergencia;
+  btn.attr("aria-pressed", soEmergencia).text(soEmergencia ? "✕ Mostrar todos os artigos" : "▶ Destacar os que falam de emergência");
+  d3.select("#nota").text(soEmergencia ? `${total} dos ${dados.length} artigos falam de emergência. Quase metade mostra dados de sensores e de pessoas, só um mostra a rede.` : "");
+  pinta();
+});
+if (location.hash === "#forum") document.body.classList.add("forum");
+</script>
+</body>
+</html>
