@@ -2,7 +2,7 @@
 
 Figura em D3 feita para a Atividade Formativa 2 (percurso A) do módulo VIS (Tópicos de Visualização de Informação) do Doutoramento em Ciência e Tecnologia Web (UAb/UTAD), 2026.
 
-**Pergunta:** na literatura sobre comunicações de emergência e redes mesh, quanto e como entra a visualização?
+**Pergunta:** com que frequência aparece a visualização na literatura sobre comunicações de emergência e redes mesh? E para que é usada?
 
 ## O que a figura mostra
 
@@ -15,6 +15,8 @@ Filtro `title_and_abstract.search`, com `publication_year:2005-2025`. Pedidos fe
 - Emergência: `("emergency communication" OR "emergency communications" OR "disaster communication" OR "disaster communications")`: 4478 artigos, 54 com visualização
 - Redes mesh: `("mesh network" OR "mesh networks" OR "mesh networking")`: 19 809 artigos, 140 com visualização
 - Com visualização: acrescentar `AND (visualization OR visualisation OR visualizing OR dashboard OR dashboards)`
+
+Repetidos com chave a 31 de dezembro de 2026, os pedidos devolveram 4481 e 54 artigos (emergência) e 19 814 e 140 (redes mesh). A figura usa os totais de 28 de dezembro.
 
 ## Classificação
 
